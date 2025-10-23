@@ -1,0 +1,4 @@
+﻿@import "tailwindcss";
+
+/* quick visual probe so you can tell it's working */
+body { background-color: #f3f4f6; color: #111827; }
